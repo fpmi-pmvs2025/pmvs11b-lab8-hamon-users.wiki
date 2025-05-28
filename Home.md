@@ -1,5 +1,7 @@
 The **Easy Book Access Library** is an Android application written entirely in Java that lets users search for books via the Google Books API, view rich metadata, and manage a local favorites list. ([GitHub][2])
+
 This repository was bootstrapped through GitHub Classroom as part of the FPMI-PMVS2025 Lab 8 assignment. ([GitHub][2])
+
 For a quick overview, see the [README](https://github.com/fpmi-pmvs2025/pmvs11b-lab8-hamon-users/blob/main/README.md); this Wiki expands on setup, architecture, API usage, database design, and more. ([GitHub Docs][1])
 
 ---
