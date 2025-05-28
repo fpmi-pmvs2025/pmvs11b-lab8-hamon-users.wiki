@@ -1,47 +1,37 @@
-Below are examples of how to represent core components in UML using PlantUML. ([PlantUML.com][8])
-
-### Class Diagram (Book Model & DB Helper)
-
-```plantuml
-@startuml
-class Book {
-  - previewLink: String
-  - title: String
-  - authors: String
-  + toString(): String
-}
-class DatabaseHelper {
-  - context: Context
-  + onCreate(db: SQLiteDatabase)
-  + onUpgrade(db: SQLiteDatabase, old: Int, new: Int)
-}
-Book --> DatabaseHelper : stores >
-@enduml
-```
-
-### Sequence Diagram (Search & Save Flow)
-
-```plantuml
-@startuml
-actor User
-User -> MainActivity: enterQuery()
-MainActivity -> Volley: newRequestQueue()
-Volley -> API: GET /volumes?q=query
-API --> Volley: JSON response
-Volley --> MainActivity: parsed List<Book>
-MainActivity -> DBHelper: insert(Book)
-@enduml
-```
+Below is the updated **diagrams** page reflecting the new `diagrams/images/` folder. Simply include these image links—no PlantUML source needed here.
 
 ---
 
-[1]: https://docs.github.com/communities/documenting-your-project-with-wikis/about-wikis "About wikis - GitHub Docs"
-[2]: https://github.com/fpmi-pmvs2025/pmvs11b-lab8-hamon-users "GitHub - fpmi-pmvs2025/pmvs11b-lab8-hamon-users: pmvs11b-lab8-hamon-users created by GitHub Classroom"
-[3]: https://developer.android.com/studio/install "Install Android Studio | Android Developers"
-[4]: https://developers.google.com/books/docs/v1/getting_started "Getting Started | Google Books APIs"
-[5]: https://google.github.io/volley/ "Volley overview - Google"
-[6]: https://developer.android.com/training/data-storage/sqlite "Save data using SQLite | App data and files - Android Developers"
-[7]: https://developers.google.com/books/docs/v1/using "Using the API | Google Books APIs"
-[8]: https://plantuml.com/class-diagram "Class diagram | plantuml.com"
-[9]: https://docs.github.com/en/get-started/exploring-projects-on-github/contributing-to-a-project "Contributing to a project - GitHub Docs"
-[10]: https://stackoverflow.com/questions/29808199/error-running-android-gradle-project-sync-failed-please-fix-your-project-and-t "Error running android: Gradle project sync failed. Please fix your ..."
+## Class Diagram
+
+![Class Diagram](https://github.com/fpmi-pmvs2025/pmvs11b-lab8-hamon-users/blob/main/diagrams/class_diagram.png)
+)
+
+---
+
+## Sequence Diagrams
+
+### 1. Search & Save Flow
+
+![Search and Save Flow](https://github.com/fpmi-pmvs2025/pmvs11b-lab8-hamon-users/blob/main/diagrams/search_save_diagram.png)
+
+
+### 2. Load Saved Books Flow
+
+![Load Saved Books Flow](https://github.com/fpmi-pmvs2025/pmvs11b-lab8-hamon-users/blob/main/diagrams/load_saved_diagram.png)
+
+
+### 3. View Book Details Flow
+
+![View Details Flow](https://github.com/fpmi-pmvs2025/pmvs11b-lab8-hamon-users/blob/main/diagrams/detail_lookup_diagram.png)
+
+
+### 4. Delete Favorite Flow
+
+![Delete Favorite Flow](https://github.com/fpmi-pmvs2025/pmvs11b-lab8-hamon-users/blob/main/diagrams/delete_diagram.png)
+
+
+
+## DB Diagram
+
+![DB Diagram](https://github.com/fpmi-pmvs2025/pmvs11b-lab8-hamon-users/blob/main/diagrams/db_diagram.png)
