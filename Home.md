@@ -4,6 +4,8 @@ This repository was bootstrapped through GitHub Classroom as part of the FPMI-PM
 
 For a quick overview, see the [README](https://github.com/fpmi-pmvs2025/pmvs11b-lab8-hamon-users/blob/main/README.md); this Wiki expands on setup, architecture, API usage, database design, and more. ([GitHub Docs][1])
 
+For a deeper dive look up our [presentation](https://www.canva.com/design/DAGou9OO3EI/db90WCeEPlmLzYfrE2V5CQ/edit?utm_content=DAGou9OO3EI&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)!
+
 ---
 
 [1]: https://docs.github.com/communities/documenting-your-project-with-wikis/about-wikis "About wikis - GitHub Docs"
